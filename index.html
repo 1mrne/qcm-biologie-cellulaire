@@ -559,6 +559,19 @@
       text-align: center;
       font-size: 0.85rem;
       color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    footer a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    footer a:hover,
+    footer a:focus-visible {
+      text-decoration: underline;
     }
 
     /* Touch devices (iPhone & iPad): Apple HIG 44px targets */
@@ -730,7 +743,8 @@
     </main>
 
     <footer>
-      Progression sauvegardée automatiquement sur cet appareil.
+      <div>Progression sauvegardée automatiquement sur cet appareil.</div>
+      <div>Contact / signaler une erreur : <a href="mailto:1mr4n3ehdr@gmail.com">1mr4n3ehdr@gmail.com</a></div>
     </footer>
   </div>
 
@@ -965,7 +979,7 @@
               B: "Elle possède des mitochondries nécessaires pour la production de l'énergie",
               C: "Elle ne possède jamais de flagelles",
               D: "Elle renferme des éléments structuraux correspondant au RER",
-              E: "Elle possède une paroi identique de celle des cellules végétales"
+              E: "Elle possède une paroi identique à celle des cellules végétales"
             },
             answers: ["A"],
             explanation: "Seule A est exacte. Une bactérie n'a ni mitochondries (B) ni RER (D), peut avoir des flagelles (C faux), et sa paroi est en peptidoglycane et non en cellulose (E faux)."
@@ -985,7 +999,7 @@
               E: "Des lysosomes"
             },
             answers: ["A"],
-            explanation: "La cellule procaryote possède des ribosomes (70S) mais aucun organite membranaire (ni Golgi, ni RE, ni noyau, ni lysosomes). Note : l'item D est imprimé « Un au » dans le scan OCR et correspond à « Un noyau »."
+            explanation: "La cellule procaryote possède des ribosomes (70S) mais aucun organite membranaire (ni Golgi, ni RE, ni noyau, ni lysosomes)."
           },
           {
             id: "ch1-2023s2-2",
@@ -1063,7 +1077,7 @@
               E: "Peuvent vivre dans une eau à plus de 100 °C"
             },
             answers: ["C", "E"],
-            explanation: "C est vraie (paroi bactérienne) et E est classiquement retenue dans ce QCM issu du quiz du cours (archéobactéries/extrêmophiles hyperthermophiles ; au sens strict des 3 domaines, ce sont surtout les Archaea qui dépassent 100 °C). A faux (très hétérogène), B faux (Woese a défini les 3 domaines), D faux (virus)."
+            explanation: "C est vraie (paroi bactérienne). E est classiquement retenue dans cette annale au sens large incluant les archéobactéries hyperthermophiles (au sens strict des 3 domaines, ce sont les Archaea qui dépassent 100 °C, la majorité des Bacteria poussant entre 0 et 90 °C). A faux (ensemble très hétérogène), B faux (Woese a défini les 3 domaines), D faux (virus)."
           },
           {
             id: "ch1-2024s1-4",
@@ -1071,11 +1085,11 @@
             num: 4,
             prompt: "Retrouver ce qui est juste :",
             options: {
-              A: "Le cytosquelette est caractéristique que des cellules eucaryotes",
-              B: "La paroi est caractéristique que des cellules végétales",
-              C: "Le nucléoïde est caractéristique que des cellules procaryotes",
+              A: "Le cytosquelette n'est caractéristique que des cellules eucaryotes",
+              B: "La paroi n'est caractéristique que des cellules végétales",
+              C: "Le nucléoïde n'est caractéristique que des cellules procaryotes",
               D: "Les virus sont caractéristiques des cellules procaryotes",
-              E: "La mitochondrie est caractéristique que des cellules animales"
+              E: "La mitochondrie n'est caractéristique que des cellules animales"
             },
             answers: ["A", "C"],
             explanation: "Dans le programme de 1re année, le cytosquelette (A) caractérise les eucaryotes et le nucléoïde (C) caractérise les procaryotes. B faux (bactéries, champignons), D faux (infectent aussi les eucaryotes), E faux (présente aussi chez les végétaux)."
@@ -1551,7 +1565,7 @@
             num: 11,
             prompt: "Concernant la structure de la membrane plasmique :",
             options: {
-              A: "La glycocalyx est constituée essentiellement de lipoprotéines",
+              A: "Le glycocalyx est constitué essentiellement de lipoprotéines",
               B: "Le nombre de protéines et de lipides dans une membrane plasmique est identique",
               C: "Les phospholipides sont des molécules amphipathiques",
               D: "Dans l'eau, les phospholipides s'organisent en liposomes",
@@ -1630,13 +1644,13 @@
             num: 7,
             prompt: "Parmi les propriétés suivantes, lesquelles vous semblent correspondre à celles de la membrane plasmique :",
             options: {
-              A: "Barrière pour la plupart de solutés physiologiques",
+              A: "Barrière pour la plupart des solutés physiologiques",
               B: "Attachement au cytosquelette",
               C: "Biosynthèse des lipides",
               D: "Non fluide"
             },
             answers: ["A", "B"],
-            explanation: "La membrane est une barrière sélective (A) et s'ancre au cytosquelette (B). La biosynthèse des lipides a lieu dans le REL (C faux) et la membrane est fluide (D faux). Note : l'item E est absent du scan de la 1re session (voir S2 QCM 8)."
+            explanation: "La membrane est une barrière sélective (A) et s'ancre au cytosquelette (B). La biosynthèse des lipides a lieu dans le REL (C faux) et la membrane est fluide (D faux). Note : seuls les items A à D figurent dans l'énoncé d'origine (voir la variante complète en 2022-2023 S2 · QCM 8)."
           },
           {
             id: "ch3-2023s1-8",
@@ -1691,7 +1705,7 @@
             num: 8,
             prompt: "Parmi les propriétés suivantes, cochez celles qui vous semblent correspondre à celles de la membrane plasmique (protéines et lipides) :",
             options: {
-              A: "Barrière pour la plupart de solutés physiologiques",
+              A: "Barrière pour la plupart des solutés physiologiques",
               B: "Attachement à la matrice extracellulaire",
               C: "Biosynthèse des lipides",
               D: "Non fluide",
@@ -1881,7 +1895,7 @@
               B: "Elle constitue une frontière sélective entre l'intérieur et l'extérieur de la cellule",
               C: "Elle est visible en microscopie optique",
               D: "Les lipides constituent le squelette structural de la membrane",
-              E: "La glycocalyx est spécifique des couches externes des membranes plasmiques uniquement"
+              E: "Le glycocalyx est spécifique des couches externes des membranes plasmiques uniquement"
             },
             answers: ["B", "D", "E"],
             explanation: "B, D (bicouche lipidique = charpente structurale) et E (glycocalyx exclusivement sur la face externe de la membrane plasmique) sont exactes. A faux (fluide et dynamique), C faux (visible en microscopie électronique, ~7-8 nm)."
@@ -2156,13 +2170,13 @@
             id: "ch4-2022s1-16",
             session: "2021-2022 S1",
             num: 16,
-            prompt: "En général, une petite molécule neutre traversera la membrane plasmique à travers :",
+            prompt: "En général, une petite molécule neutre traversera la membrane plasmique :",
             options: {
-              A: "Les canaux indépendamment de leur gradient de concentration",
-              B: "Les protéines de transport contre leur gradient de concentration",
-              C: "La bicouche lipidique en faveur de son gradient de concentration",
-              D: "La bicouche lipidique quel que soit son gradient de concentration",
-              E: "Un mécanisme non spécifique"
+              A: "Par les canaux indépendamment de leur gradient de concentration",
+              B: "Par les protéines de transport contre leur gradient de concentration",
+              C: "Par la bicouche lipidique en faveur de son gradient de concentration",
+              D: "Par la bicouche lipidique quel que soit son gradient de concentration",
+              E: "Par un mécanisme non spécifique"
             },
             answers: ["C", "E"],
             explanation: "Une petite molécule neutre passe par diffusion simple : directement à travers la bicouche lipidique dans le sens de son gradient de concentration (C), par un mécanisme non spécifique (E)."
@@ -2179,8 +2193,8 @@
               D: "Les substances sécrétées en réponse à un signal extracellulaire sont stockées dans des vésicules de sécrétion",
               E: "L'internalisation du cholestérol par endocytose nécessite la mise en jeu de récepteurs membranaires"
             },
-            answers: ["B", "D", "E"],
-            explanation: "B (phagocytes professionnels : macrophages, neutrophiles), D (sécrétion contrôlée) et E (récepteurs LDL) sont exactes. A faux (endocytose médiée par récepteurs, pas phagocytose), C faux (sucres et acides aminés passent normalement par des transporteurs membranaires spécifiques)."
+            answers: ["B", "C", "D", "E"],
+            explanation: "B (phagocytes professionnels : macrophages, neutrophiles), C (la pinocytose absorbe du liquide extracellulaire avec ses solutés dissous comme des sucres et des acides aminés, en complément de leurs transporteurs membranaires spécifiques), D (sécrétion contrôlée) et E (récepteurs LDL) sont exactes. A faux (endocytose médiée par récepteurs, pas phagocytose)."
           },
           {
             id: "ch4-2022s1-19",
@@ -2260,8 +2274,8 @@
               D: "Sont couplés à une source d'énergie",
               E: "Fonctionnent selon un mode de transport passif"
             },
-            answers: ["B", "E"],
-            explanation: "Les canaux ioniques sont sélectifs (B) et assurent un transport passif dans le sens du gradient électrochimique (E, donc A et D faux). On les distingue classiquement des transporteurs/perméases uniport à changement de conformation (C faux)."
+            answers: ["B", "C", "E"],
+            explanation: "Les canaux ioniques sont sélectifs (B), assurent un transport passif dans le sens du gradient électrochimique (E, donc A et D faux) et sont classés comme des transporteurs de type uniport (passage d'une seule espèce ionique à la fois, C)."
           },
           {
             id: "ch4-2023s1-12",
@@ -2271,7 +2285,7 @@
             options: {
               A: "Sont saturables",
               B: "Ils réalisent toujours leurs transports dans le sens du gradient chimique",
-              C: "Ils sont composés des lipides hydrophiles",
+              C: "Ils sont composés de lipides hydrophiles",
               D: "Ceux qui hydrolysent l'ATP assurent un transport actif primaire",
               E: "La perméase au glucose (GLUT-1) est un uniport"
             },
@@ -2411,7 +2425,7 @@
               A: "Transporter des ions à travers la membrane",
               B: "Transporter des xénobiotiques",
               C: "Transporter des substrats de manière active en utilisant de l'ATP",
-              D: "Leur surexpression est à l'origine de la chimiorésistance à certaines tumeurs",
+              D: "Leur surexpression est à l'origine de la chimiorésistance de certaines tumeurs",
               E: "Maintenir l'équilibre acido-basique dans la cellule"
             },
             answers: ["B", "C", "D"],
@@ -2710,7 +2724,7 @@
               B: "Protéines fibrillaires présentes dans le nucléoplasme",
               C: "Caractéristiques des fonctions dynamiques",
               D: "Protéines globulaires qui polymérisent",
-              E: "Sont variables en fonction des cellules concernées"
+              E: "Variables en fonction des cellules concernées"
             },
             answers: ["A", "B", "E"],
             explanation: "Protéines fibrillaires présentes dans le hyaloplasme (A : kératines, vimentine, desmine...) et dans le nucléoplasme (B : lamines), variables selon le type cellulaire (E). C faux (rôle structural/mécanique stable), D faux (fibrillaires, pas globulaires)."
@@ -2861,7 +2875,7 @@
             num: 27,
             prompt: "Concernant les protéines du cytosol :",
             options: {
-              A: "Les protéines résidentes du cytosol possèdent un peptide signal à leur extrémité amine",
+              A: "Les protéines résidentes du cytosol possèdent un peptide signal à leur extrémité aminée",
               B: "Des protéines synthétisées dans le cytosol peuvent s'intégrer dans la membrane plasmique",
               C: "Les protéines du cytosol sont fortement glycosylées",
               D: "Les protéines du cytosol sont stockées jusqu'à ce qu'un signal extracellulaire stimule leur sécrétion",
@@ -2929,8 +2943,8 @@
               D: "Migration des chromosomes",
               E: "Cytodiérèse"
             },
-            answers: ["A", "B", "E"],
-            explanation: "Les microfilaments d'actine assurent la migration cellulaire (A), la contraction musculaire (B) et la cytodiérèse via l'anneau contractile (E). Le transport vésiculaire majeur (C) et la migration des chromosomes (D) relèvent classiquement des microtubules."
+            answers: ["A", "B", "C", "E"],
+            explanation: "Les microfilaments d'actine assurent la migration cellulaire (A), la contraction musculaire (B), le transport intracellulaire de vésicules — notamment lors de l'exocytose via la myosine I — (C) et la cytodiérèse via l'anneau contractile (E). La migration des chromosomes (D) relève exclusivement des microtubules du fuseau mitotique."
           },
           {
             id: "ch5-2024s1-31",
@@ -2977,7 +2991,7 @@
               E: "Du cytosquelette"
             },
             answers: ["B"],
-            explanation: "Le cytosol correspond à la phase liquide aqueuse du hyaloplasme : eau, ions, protéines solubles et petites molécules dissoutes (B). Le hyaloplasme regroupe le cytosol + le cytosquelette, et le cytoplasme inclut en plus les organites (mitochondries)."
+            explanation: "Le cytosol correspond à la phase liquide aqueuse du hyaloplasme : eau, ions, protéines solubles et petites molécules dissoutes (B). Les ribosomes libres (D) y baignent mais ne représentent pas à eux seuls sa composition principale ; le hyaloplasme regroupe cytosol + cytosquelette (E) et le cytoplasme inclut en plus les organites (C)."
           },
           {
             id: "ch5-2025s1-18",
@@ -2992,7 +3006,7 @@
               E: "Ils participent à la formation de la membrane plasmique"
             },
             answers: ["B", "C"],
-            explanation: "Le cortex d'actine maintient la forme et la stabilité mécanique sous-membranaire (B), et l'anneau contractile d'actine-myosine forme le sillon de division lors de la cytodiérèse (C)."
+            explanation: "Le cortex d'actine maintient la forme et la stabilité mécanique sous-membranaire (B), et l'anneau contractile d'actine-myosine forme le sillon de division lors de la cytodiérèse (C). Le transport principal des vésicules dans le cytoplasme (D) relève surtout des microtubules (même si l'actine/myosine I participe au transport vésiculaire cortical lors de l'exocytose)."
           },
           {
             id: "ch5-2025s1-19",
@@ -3463,7 +3477,7 @@
               E: "Les maladies mitochondriales d'origine génétique sont transmises uniquement par la mère"
             },
             answers: ["A", "B", "E"],
-            explanation: "A (UCP découple le gradient de H⁺ pour produire de la chaleur), B (cytochrome c → apoptose) et E (transmission maternelle stricte de l'ADNmt) sont exactes. C faux (la thermogenèse diminue la synthèse d'ATP), D faux (UCP dans la membrane interne)."
+            explanation: "A (UCP découple le gradient de H⁺ pour produire de la chaleur), B (cytochrome c → apoptose) et E (transmission maternelle stricte pour les mutations de l'ADN mitochondrial) sont exactes. C faux (la thermogenèse diminue la synthèse d'ATP), D faux (UCP dans la membrane interne)."
           },
 
           // --- 2025-2026 S2 ---
@@ -3619,7 +3633,7 @@
             options: {
               A: "Nombreux lysosomes pour la destruction des micro-organismes pathogènes",
               B: "Microfilaments abondants pour la contraction",
-              C: "Microtubules abondants pour le transport des vésicules neurotransmetteurs",
+              C: "Microtubules abondants pour le transport des vésicules de neurotransmetteurs",
               D: "Appareil de Golgi riche pour la production d'enzymes lytiques",
               E: "Réticulum endoplasmique lisse développé pour détoxifier les xénobiotiques"
             },
@@ -3910,14 +3924,14 @@
             num: 27,
             prompt: "Rôle du signal peptidique dans la translocation des protéines dans la lumière du RER :",
             options: {
-              A: "Il permet la reconnaissance de la protéine par le SRP dans le cytoplasme",
+              A: "Il permet la reconnaissance de la protéine par la SRP dans le cytoplasme",
               B: "Il dirige la protéine vers le noyau pour une éventuelle modification post-traductionnelle",
               C: "Il est éliminé après la translocation dans la lumière du RER",
               D: "Il sert à ancrer la protéine dans la membrane du RER",
               E: "Il est indispensable pour le repliement de la protéine dans la lumière du RER"
             },
             answers: ["A", "C"],
-            explanation: "Le peptide signal est reconnu par la SRP dans le cytosol (A) puis clivé par la signal peptidase après translocation dans la lumière du RER (C). Le repliement est assuré par des chaperons (E faux)."
+            explanation: "Le peptide signal est reconnu par la SRP dans le cytosol (A) puis clivé par la signal peptidase après translocation dans la lumière du RER (C). D faux pour les protéines solubles de la lumière du RER (leur peptide signal est clivé ; seules des séquences signal-ancre non clivées ancrent des protéines membranaires), E faux (le repliement est assuré par des chaperons)."
           },
           {
             id: "ch7-2025s1-28",
@@ -4055,7 +4069,7 @@
               D: "Produit directement l'ATP"
             },
             answers: ["A", "B", "C"],
-            explanation: "A, B et C sont exactes. D faux (mitochondries / glycolyse). Note : l'item E n'est pas visible dans le scan OCR."
+            explanation: "A, B et C sont exactes. D faux (mitochondries / glycolyse). Note : l'item E est illisible sur l'énoncé source."
           },
           {
             id: "ch7-2026s2-14",
@@ -4069,7 +4083,7 @@
               D: "Contiennent des enzymes digestives"
             },
             answers: ["B", "C", "D"],
-            explanation: "B, C et D sont exactes. A faux (synthèse des protéines par les ribosomes / RER). Note : l'item E est masqué par un filigrane dans le scan OCR."
+            explanation: "B, C et D sont exactes. A faux (synthèse des protéines par les ribosomes / RER). Note : l'item E est illisible sur l'énoncé source."
           }
         ]
       },
@@ -4271,7 +4285,7 @@
               E: "Une mise en place du fuseau mitotique (microtubules)"
             },
             answers: ["A", "B", "E"],
-            explanation: "En prophase, la chromatine se condense en chromosomes visibles (A), le fuseau mitotique se met en place (E) et l'enveloppe nucléaire se dissocie progressivement (B). C = anaphase, D = fin de télophase."
+            explanation: "En prophase (jusqu'à la fin de prophase / prométaphase), la chromatine se condense en chromosomes visibles (A), le fuseau mitotique se met en place (E) et l'enveloppe nucléaire se dissocie (B). C = anaphase, D = fin de télophase."
           },
 
           // --- 2021-2022 S1 ---
@@ -4279,7 +4293,7 @@
             id: "ch9-2022s1-38",
             session: "2021-2022 S1",
             num: 38,
-            prompt: "La formation des ribosomes est liée à l'activité de :",
+            prompt: "La formation des ribosomes est liée à l'activité du :",
             options: {
               A: "Nucléole",
               B: "Appareil de Golgi",
@@ -4298,7 +4312,7 @@
             options: {
               A: "Le composant essentiel du nucléole",
               B: "Une région du chromosome",
-              C: "Est de deux types, l'euchromatine et l'hétérochromatine",
+              C: "De deux types, l'euchromatine et l'hétérochromatine",
               D: "Constituée d'ADN et de protéines histones",
               E: "La forme condensée du chromosome"
             },
@@ -4491,7 +4505,7 @@
               E: "Les points de contrôle assurent la progression automatique du cycle"
             },
             answers: ["B", "C"],
-            explanation: "B et C sont exactes. A faux (la réplication a lieu en phase S ; note : l'indice après G est absent dans le scan OCR), D faux (durée variable selon les types cellulaires), E faux (les points de contrôle vérifient et peuvent bloquer le cycle en cas d'anomalie)."
+            explanation: "B et C sont exactes. A faux (la réplication a lieu en phase S, et non en phase G1 ou G2), D faux (durée variable selon les types cellulaires), E faux (les points de contrôle vérifient et peuvent bloquer le cycle en cas d'anomalie)."
           },
 
           // --- 2025-2026 S2 ---
