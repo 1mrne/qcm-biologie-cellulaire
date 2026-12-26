@@ -1740,11 +1740,11 @@
               <button type="button" class="filter-btn" data-type-filter="qroc" aria-pressed="false">QROC</button>
             </div>
 
-            <button type="button" id="course-only-btn" class="btn btn-toggle" aria-pressed="false" title="Masquer les questions hors PDF cour/" hidden>
+            <button type="button" id="course-only-btn" class="btn btn-toggle" aria-pressed="false" title="Masquer les questions non trouvées dans le Drive 2026/2027" hidden>
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
               </svg>
-              <span>Cours uniquement</span>
+              <span>Drive 2026/2027</span>
             </button>
           </div>
 
@@ -6727,14 +6727,14 @@
       if (q.courseCoverage === "hors_cours") {
         const hc = document.createElement("span");
         hc.className = "tag tag-hors-cours";
-        hc.title = "Non couvert par les PDF du dossier cour/";
-        hc.textContent = "Hors cours";
+        hc.title = "Notion non trouvée dans les PDF du Drive 2026/2027";
+        hc.textContent = "Non trouvée dans le Drive 2026/2027";
         metaLeft.appendChild(hc);
       } else if (q.courseCoverage === "partiel_hors_cours") {
         const phc = document.createElement("span");
         phc.className = "tag tag-partiel-hors-cours";
-        phc.title = "Certaines propositions ou précisions sont hors PDF cour/";
-        phc.textContent = "Partiel hors cours";
+        phc.title = "Certaines propositions ou précisions ne figurent pas dans les PDF du Drive 2026/2027";
+        phc.textContent = "Partiellement hors Drive 2026/2027";
         metaLeft.appendChild(phc);
       }
     }
@@ -7279,7 +7279,7 @@
       const scopeParts = [chapter.title];
       if (state.session !== "all") scopeParts.push(state.session);
       if (state.typeFilter !== "all") scopeParts.push(state.typeFilter.toUpperCase());
-      if (state.courseOnly) scopeParts.push("Cours uniquement");
+      if (state.courseOnly) scopeParts.push("Drive 2026/2027");
       const scopeLabel = scopeParts.join(" · ");
 
       pendingResetContext = { mod, chapter, pool, hasFullScope };
