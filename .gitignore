@@ -3,3 +3,5 @@ figures/*
 !figures/page_041_figure_01.png
 !figures/page_041_figure_03.png
 !figures/page_042_figure_01.png
+!figures/genetique/
+!figures/genetique/*.png
